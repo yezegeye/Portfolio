@@ -1,269 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Portfolio of Ye'Amlak Zegeye, software engineer with a Wellesley CS and Philosophy background, focused on applied AI and machine learning." />
-        <meta name="author" content="Ye'Amlak Zegeye" />
-        <title>Ye'Amlak Zegeye | Software Engineer</title>
-        <link rel="icon" type="image/x-icon" href="assets/logo.png" />
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Ye'Amlak Zegeye</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/myprofile.png" alt="Portrait of Ye'Amlak Zegeye" /></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#research">Research</a></li>
-                    <li class="nav-item"><a clasßs="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                </ul>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ye'Amlak Zegeye | Software Engineer</title>
+    <meta name="description" content="Ye'Amlak Zegeye is a software engineer in Chicago who builds software and studies how AI systems and public infrastructure affect people." />
+    <meta name="author" content="Ye'Amlak Zegeye" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ye'Amlak Zegeye | Software Engineer" />
+    <meta property="og:description" content="I build software and study how AI systems and public infrastructure affect people." />
+    <meta property="og:url" content="https://yezegeye.github.io/Portfolio/" />
+    <meta property="og:image" content="https://yezegeye.github.io/Portfolio/assets/myprofile.png" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+<header class="top wrap">
+    <a class="name" href="#">Ye’Amlak Zegeye</a>
+    <p class="where">Chicago · <span id="chi-time">—</span></p>
+    <nav>
+        <a href="https://github.com/yezegeye" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ye-amlak-zegeye-99aa89214" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+</header>
+
+<section class="hero wrap">
+    <div class="hero-text">
+        <h1>I build software and study how AI systems and public infrastructure affect people.</h1>
+        <p>Software engineer in Chicago, most recently at McMaster-Carr. I studied Computer Science and Philosophy at Wellesley (’24), and my work tends to sit where the two meet: how systems get built, and who they end up working for.</p>
+    </div>
+    <img class="portrait" src="assets/myprofile.webp" width="600" height="600" alt="Portrait of Ye'Amlak Zegeye outdoors in autumn" />
+</section>
+
+<nav class="line wrap" aria-label="Sections">
+    <ol>
+        <li><a href="#projects"><span class="stop"></span>Projects</a></li>
+        <li><a href="#research"><span class="stop"></span>Research</a></li>
+        <li><a href="#class"><span class="stop"></span>Class work</a></li>
+        <li><a href="#experience"><span class="stop"></span>Experience</a></li>
+        <li><a href="#skills"><span class="stop"></span>Skills</a></li>
+    </ol>
+</nav>
+
+<main class="wrap">
+
+    <!-- ============ Projects ============ -->
+    <section id="projects" class="section" style="--line: var(--red)">
+        <h2>Projects</h2>
+
+        <article class="project" style="--c: var(--blue)">
+            <figure class="visual">
+                <div class="annotated">
+                    <img src="assets/transit-three.webp" width="1680" height="635" loading="lazy" alt="Three maps of Chicago census tracts colored by jobs reachable by transit within 30, 45 and 60 minutes; access spreads outward from the Loop as the time limit grows" />
+                    <span class="note loop" aria-hidden="true">← the Loop</span>
+                </div>
+                <figcaption class="thirds">
+                    <span><b>30 minutes</b> <i>median tract: 46,225 jobs</i></span>
+                    <span><b>45 minutes</b> <i>median tract: 633,132 jobs</i></span>
+                    <span><b>60 minutes</b> <i>median tract: 1,131,815 jobs</i></span>
+                </figcaption>
+            </figure>
+            <div class="project-head">
+                <p class="meta"><span class="tag">2026</span></p>
+                <h3>Chicago Transit Access</h3>
+                <p class="kicker"><mark>C++ routing engine</mark> · <mark>pybind11</mark> · <mark>geopandas</mark> · <mark>gradient-boosted model</mark> · <mark>FastAPI</mark> · <mark>Docker</mark> · <mark>AWS Lambda</mark> · <mark>CI/CD</mark></p>
+                <dl class="facts">
+                    <div><dt>1.6×</dt><dd>more jobs within 45 min for the richest neighborhoods vs. the poorest</dd></div>
+                    <div><dt>26×</dt><dd>faster than pure Python</dd></div>
+                    <div><dt>~90%</dt><dd>of access explained by location alone (R² 0.90)</dd></div>
+                </dl>
             </div>
-        </nav>
-        <div class="container-fluid p-0">
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">Ye'Amlak Zegeye</h1>
-                    <div class="subheading mb-5">
-                        Software Engineer · Applied AI &amp; Machine Learning
-                    </div>
-                    <p class="lead mb-4">Hi! I’m a software engineer and researcher with 2 years of experience designing and shipping production code. I’m fascinated by AI and machine learning, and I believe in leveraging technology to pursue a more equitable, just, and ethical future.</p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/ye-amlak-zegeye-99aa89214" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/yezegeye" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    </div>
+            <div class="project-body">
+                <p class="step">1 · The question</p>
+                <p>How many jobs can each Chicago neighborhood reach by transit, and does it depend on income? The highest-income tracts reach <strong>1.6 times</strong> as many jobs within 45 minutes as the lowest, mostly because they’re closer to the Loop.</p>
+
+                <p class="step">2 · The instrument</p>
+                <p>A C++ router (Connection Scan Algorithm) computes door-to-door times between every tract, every minute of the morning peak. It’s validated against a reference implementation, CTA’s schedule and Google Maps.</p>
+
+                <p class="step">3 · What the model adds</p>
+                <p>A gradient-boosted model predicts the router’s answer from location alone and explains about 90% of it. The rest is the network itself, and the model misses most on the South and West Sides. It’s deployed on AWS Lambda, and CI blocks any release whose error for lower-income tracts exceeds 1.75 times that for the highest.</p>
+                <p class="links">
+                    <a href="https://yezegeye.github.io/transit-access/" target="_blank" rel="noopener noreferrer">Interactive map</a>
+                    <a href="https://github.com/yezegeye/transit-access/blob/main/ml/MODEL_CARD.md" target="_blank" rel="noopener noreferrer">Model card</a>
+                    <a href="https://github.com/yezegeye/transit-access" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+                </p>
+            </div>
+        </article>
+
+        <article class="project" style="--c: var(--orange)">
+            <figure class="visual">
+                <svg class="dots" viewBox="0 0 1000 380" role="img" aria-label="Scatter plot of 159 recordings of Summertime in two clusters, from quieter and sombre on the left to louder and brighter on the right"><circle class="b" cx="602.6" cy="229.1" r="6" data-p="Big Brother &amp; The Holding Company" data-al="The Essential Janis Joplin" data-img="https://cdn-images.dzcdn.net/images/cover/6ee9433921eec3a729d4cf33bf9ac870/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="203.9" cy="183.6" r="6" data-p="Ella Fitzgerald" data-al="Pure Ella" data-img="https://cdn-images.dzcdn.net/images/cover/4f8d3197d1311deaaf6cfe5c2025e434/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="343.5" cy="210.4" r="6" data-p="The Zombies" data-al="Begin Here (Mono Remastered)" data-img="https://cdn-images.dzcdn.net/images/cover/91fae94350e9d1b4b84131db948dfe74/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="505.8" cy="195.0" r="6" data-p="Sam Cooke" data-al="The Best of Sam Cooke" data-img="https://cdn-images.dzcdn.net/images/cover/81c28a9811f118f7574f3507fb8c45ad/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="890.1" cy="336.8" r="6" data-p="Sublime" data-al="Sublime" data-img="https://cdn-images.dzcdn.net/images/cover/e59ad92844acb32752d14e0f16bff6b2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="431.8" cy="100.4" r="6" data-p="Charlie Parker" data-al="April In Paris: The Genius Of Charlie Parker #2" data-img="https://cdn-images.dzcdn.net/images/cover/4c34c8fce900fae733cf06d7692ab240/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="529.6" cy="124.0" r="6" data-p="Al Green" data-al="Tired of Being Alone" data-img="https://cdn-images.dzcdn.net/images/cover/13a09d8e645b51b80934d4a495f9cdde/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="682.9" cy="92.4" r="6" data-p="Lana Del Rey" data-al="Norman Fucking Rockwell!" data-img="https://cdn-images.dzcdn.net/images/cover/c0f4f022fa51f13e877aae2e758e241d/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="400.0" cy="140.1" r="6" data-p="Doc Watson" data-al="Doc &amp; Dawg" data-img="https://cdn-images.dzcdn.net/images/cover/04506de96e5c60389ea43fab8785c27c/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="824.4" cy="216.3" r="6" data-p="Billy Stewart" data-al="By George And Ira: Red Hot On Gershwin" data-img="https://cdn-images.dzcdn.net/images/cover/03fbb5194a23f34c5c72f25df18b7d16/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="732.5" cy="136.4" r="6" data-p="Rosinha De Valença" data-al="Um Violão em Primeiro Plano" data-img="https://cdn-images.dzcdn.net/images/cover/4b187c944337dfae3c74fab521de1d13/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="213.9" cy="124.1" r="6" data-p="Mahalia Jackson" data-al="Bless This House" data-img="https://cdn-images.dzcdn.net/images/cover/4957c79fac933665261f3f4a909b294f/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="238.9" cy="118.7" r="6" data-p="Lana Del Rey" data-al="Summertime The Gershwin Version" data-img="https://cdn-images.dzcdn.net/images/cover/291c10a676bbb739a3300c6a0844f500/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="366.2" cy="162.2" r="6" data-p="Miles Davis" data-al="Porgy And Bess" data-img="https://cdn-images.dzcdn.net/images/cover/0b298830ceeddfca22507ba284fe36d1/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="560.2" cy="183.5" r="6" data-p="T-Pain" data-al="On Top of The Covers (Live from The Sun Rose)" data-img="https://cdn-images.dzcdn.net/images/cover/113dfe839e8a60297af4777e25236a0d/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="653.8" cy="186.2" r="6" data-p="The Ventures" data-al="Beach Party" data-img="https://cdn-images.dzcdn.net/images/cover/0b895330d27206f2b9acca25f154830b/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="815.8" cy="76.1" r="6" data-p="BB Seaton" data-al="Summertime (Save It For a Rainy Day) - Single" data-img="https://is1-ssl.mzstatic.com/image/thumb/Music/v4/76/e9/dd/76e9dd57-e76e-91e5-0f08-53ed6a265246/4050486073124_cover.jpg/500x500bb.jpg"></circle><circle class="b" cx="602.0" cy="67.9" r="6" data-p="Bobby Montez" data-al="Latin Lounge Essentials" data-img="https://cdn-images.dzcdn.net/images/cover/24588084f513c5fe1f93dc012e970165/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="96.5" cy="130.9" r="6" data-p="Nina Simone" data-al="Soft Silk - My Baby Just Cares For Me" data-img="https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="248.9" cy="177.6" r="6" data-p="The New Stan Getz Quartet" data-al="Getz Au Go Go (Live At Café Au Go Go, 1964 / 2025 Remaster)" data-img="https://cdn-images.dzcdn.net/images/cover/de1b04d44efa09057c7db8bca1901eab/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="376.8" cy="88.3" r="6" data-p="Angelique Kidjo" data-al="Keep On Moving - The Best Of" data-img="https://cdn-images.dzcdn.net/images/cover/08e23073446c7c028f8232ae28075885/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="295.9" cy="226.9" r="6" data-p="West of West" data-al="Sunbed Chill Out Vol. 2" data-img="https://cdn-images.dzcdn.net/images/cover/305ce57ea9b469b925f8c156be79e60f/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="363.2" cy="196.0" r="6" data-p="Doc &amp; Merle Watson" data-al="Elementary Doctor Watson" data-img="https://cdn-images.dzcdn.net/images/cover/0bff447545cbafdd9f1ae1e8471e8242/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="217.1" cy="153.0" r="6" data-p="The Modern Jazz Quartet" data-al="Plays George Gershwin&#x27;s Porgy And Bess" data-img="https://cdn-images.dzcdn.net/images/cover/b99f79f762b64d5a7b7a83bac41cbf4b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="300.4" cy="150.9" r="6" data-p="The Wailin&#x27; Jennys" data-al="Live at the Mauch Chunk Opera House" data-img="https://cdn-images.dzcdn.net/images/cover/747690b3d401f1c6467be44d0e0bea37/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="305.2" cy="159.7" r="6" data-p="Renee Olstead" data-al="Renee Olstead" data-img="https://cdn-images.dzcdn.net/images/cover/68ac53fad40569fa7b38dc3ba9b72de5/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="255.6" cy="202.2" r="6" data-p="Scarlett Johansson" data-al="Unexpected Dreams - Songs From The Stars" data-img="https://cdn-images.dzcdn.net/images/cover/0b90edeaa95e9a0aa742195c329961c9/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="396.5" cy="237.5" r="6" data-p="Duke Ellington" data-al="Duke Ellington Presents… (Remastered 2014)" data-img="https://cdn-images.dzcdn.net/images/cover/115aebf39c27ef80f313a473facacb64/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="215.7" cy="175.2" r="6" data-p="Annie Lennox" data-al="Nostalgia" data-img="https://cdn-images.dzcdn.net/images/cover/b29ac0e4b039dab0d7e0ace0a0bca502/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="607.0" cy="201.6" r="6" data-p="Fantasia" data-al="I Believe" data-img="https://cdn-images.dzcdn.net/images/cover/4fa1fb74d37cf8e8ee608848a1c34ab6/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="383.2" cy="275.6" r="6" data-p="Sidney Bechet" data-al="Classics in Swingtime (2026 Remaster)" data-img="https://cdn-images.dzcdn.net/images/cover/a361cf1d3b408db3b3d26e38f94393b2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="319.7" cy="234.7" r="6" data-p="Kat Edmonson" data-al="Take To The Sky" data-img="https://cdn-images.dzcdn.net/images/cover/edcd27c8680fd7c2bb9be44e3bcef41a/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="697.3" cy="108.6" r="6" data-p="Me First and the Gimme Gimmes" data-al="Are a Drag" data-img="https://cdn-images.dzcdn.net/images/cover/26231ba2c960d19664aace7d01745a26/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="485.8" cy="143.2" r="6" data-p="Lena Horne" data-al="Stormy Weather (Expanded Edition)" data-img="https://cdn-images.dzcdn.net/images/cover/3a7f43248c8010e1cf28d252b5df26a7/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="839.5" cy="140.4" r="6" data-p="Sarah Vaughan" data-al="Verve Remixed" data-img="https://cdn-images.dzcdn.net/images/cover/33f85479b4b76dd4eb445f80f25655de/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="121.5" cy="235.0" r="6" data-p="Booker T. &amp; the M.G.&#x27;s" data-al="The Best Of..." data-img="https://cdn-images.dzcdn.net/images/cover/5961c0c44dd45a1669f2a735f5355b86/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="444.7" cy="167.0" r="6" data-p="Fausto Papetti" data-al="Somethin&#x27; Saxy" data-img="https://cdn-images.dzcdn.net/images/cover/af768ccac826d6c8ec660ee62ca20716/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="638.9" cy="221.7" r="6" data-p="Fanfare Ciocarlia" data-al="20" data-img="https://cdn-images.dzcdn.net/images/cover/d896e82e639e3d3afbb49b05db2930c9/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="420.4" cy="177.8" r="6" data-p="Albert Ayler" data-al="Spiritual Jazz 4: Americans in Europe" data-img="https://cdn-images.dzcdn.net/images/cover/3aafa89f966de1ad261a6fbf7cb973ee/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="422.4" cy="154.1" r="6" data-p="Herbert Katz Quintet" data-al="The Albert Ayler Story" data-img="https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/e8/e4/74e8e4a9-a870-feed-0de2-eafda6c121c5/ESPDISK4072DI.jpg/500x500bb.jpg"></circle><circle class="b" cx="818.4" cy="219.5" r="6" data-p="Sonny &amp; Cher" data-al="The Wonderous World Of Sonny &amp; Cher" data-img="https://cdn-images.dzcdn.net/images/cover/03e8862862cf1f8fd99ea3ae46756ce4/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="518.9" cy="152.2" r="6" data-p="Lainie Kazan" data-al="Lainie Kazan" data-img="https://cdn-images.dzcdn.net/images/cover/c5faa41504d2e98232d1389b804f2567/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="696.0" cy="199.4" r="6" data-p="Fun Boy Three" data-al="Fun Boy Three" data-img="https://cdn-images.dzcdn.net/images/cover/dd3d286c26b8cbb4d3eefc73b08e2b4d/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="254.2" cy="191.2" r="6" data-p="The Walker Brothers" data-al="Portrait (Deluxe Edition)" data-img="https://cdn-images.dzcdn.net/images/cover/3166f4ce7f46092f25e1b475d4c8ce57/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="352.9" cy="112.9" r="6" data-p="Dennis DeYoung" data-al="10 On Broadway" data-img="https://cdn-images.dzcdn.net/images/cover/c77fbb227a1c8da643805888b0faa271/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="594.6" cy="15.9" r="6" data-p="Big Time Sarah And The BTS Express" data-al="Lay It On &#x27;Em Girls" data-img="https://cdn-images.dzcdn.net/images/cover/4af07deda956942ab56de0e4094a3b1c/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="427.4" cy="186.6" r="6" data-p="Jason Rebello" data-al="Make It Real" data-img="https://cdn-images.dzcdn.net/images/cover/e46fe021ed2c7ff56578fe7de5201980/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="986.0" cy="176.9" r="6" data-p="Smoma" data-al="Songs to Remember" data-img="https://cdn-images.dzcdn.net/images/cover/ffaab44e38a06307ed7e162e5df873b8/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="469.3" cy="142.6" r="6" data-p="Tok Tok Tok" data-al="Gershwin With Strings" data-img="https://cdn-images.dzcdn.net/images/cover/3fbca80817212830bc68fbd7a6cd05f3/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="777.6" cy="198.7" r="6" data-p="Frances Faye" data-al="No Reservations (Expanded Edition)" data-img="https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d7/ec/f1d7ec83-bd5e-1f64-4fd7-11f9ccd2f078/00602567584124.rgb.jpg/500x500bb.jpg"></circle><circle class="b" cx="493.5" cy="67.4" r="6" data-p="The Buckinghams" data-al="Kind of a Drag (Expanded Edition)" data-img="https://cdn-images.dzcdn.net/images/cover/03c919b57eec8f0d75e2e259fe2d38bd/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="197.0" cy="206.4" r="6" data-p="The Twilight Singers" data-al="She Loves You" data-img="https://cdn-images.dzcdn.net/images/cover/39375ef5f2079ed7e80015160752f830/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="432.0" cy="148.8" r="6" data-p="James Brown" data-al="Mutha&#x27;s Nature" data-img="https://cdn-images.dzcdn.net/images/cover/775282981659938b438544c453dc91b2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="417.0" cy="125.8" r="6" data-p="Ethel Waters" data-al="Presenting Ethel Waters" data-img="https://cdn-images.dzcdn.net/images/cover/80543eaa55253f75a2ce2525fe798b40/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="398.7" cy="101.2" r="6" data-p="Willie Nelson" data-al="Summertime: Willie Nelson Sings Gershwin" data-img="https://cdn-images.dzcdn.net/images/cover/3e7521d336ea1111aea3c646dc3ee917/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="338.4" cy="204.2" r="6" data-p="Billy Strings" data-al="Rock Of Ages" data-img="https://cdn-images.dzcdn.net/images/cover/6eb7c1a3531ead010aad596f87eb13ae/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="137.5" cy="139.5" r="6" data-p="Helen Jepson" data-al="Lawrence Tibbett: From Broadway to Hollywood" data-img="https://cdn-images.dzcdn.net/images/cover/f43a53ca7817e24fb2eb641f4439ea30/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="14.0" cy="142.7" r="6" data-p="Betty Lane" data-al="Porgy And Bess" data-img="https://cdn-images.dzcdn.net/images/cover/4f1758cc6b9ee457061021cd9ed8e553/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="74.4" cy="145.0" r="6" data-p="Sir Simon Rattle" data-al="Gershwin: Porgy and Bess (Highlights)" data-img="https://cdn-images.dzcdn.net/images/cover/7c799816e9a9d7745cdf1d5ee9846627/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="295.1" cy="292.3" r="6" data-p="Denis Solee" data-al="Gershwin on Sax: The Timeless Music Of George Gershwin Featuring Tenor Sax and Orchestra" data-img="https://cdn-images.dzcdn.net/images/cover/07bb8b62adf0b983d27a42d6939d8ca4/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="144.8" cy="133.9" r="6" data-p="Greta Leja" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/a84f289f4988f8d67d9bac02e8771fd9/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="369.3" cy="225.6" r="6" data-p="Jazzamor" data-al="Lazy Sunday Afternoon" data-img="https://cdn-images.dzcdn.net/images/cover/3c72b63624e2efff76a6faf23df3a342/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="487.6" cy="166.2" r="6" data-p="Chet Baker" data-al="Chet In Paris: Everything Happens To Me - The Complete Barclay Recording Vol. 2" data-img="https://cdn-images.dzcdn.net/images/cover/c448ff9dbdd0cad9a68306511a6a3561/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="448.9" cy="104.1" r="6" data-p="Joanne Shaw Taylor" data-al="Wild" data-img="https://cdn-images.dzcdn.net/images/cover/cb0519fa6b5adf46a12727d400bc756f/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="318.4" cy="86.1" r="6" data-p="Lars Gullin" data-al="With Gösta Theselius Orchestra Vol. 1" data-img="https://cdn-images.dzcdn.net/images/cover/a2fa4c4a7a51d873de6e6cc5d796b803/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="96.5" cy="130.9" r="6" data-p="Nina Simone" data-al="Soft Silk - My Baby Just Cares For Me" data-img="https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="608.3" cy="81.7" r="6" data-p="Klaus Wunderlich" data-al="Golden Sound of Hammond" data-img="https://cdn-images.dzcdn.net/images/cover/b8943f8cce353d45dd394dabab1da57d/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="540.9" cy="177.9" r="6" data-p="Manhattan Jazz Quartett" data-al="New York Lounge Jazz (Vocal Classics)" data-img="https://cdn-images.dzcdn.net/images/cover/df33d9a2ef680d0082aa05180dd4f1b2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="314.4" cy="267.6" r="6" data-p="Bengt Hallberg" data-al="Dinah" data-img="https://cdn-images.dzcdn.net/images/cover/37205adad4ca111858ec3db6bf67293d/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="616.2" cy="176.3" r="6" data-p="Harry Manx" data-al="20 Strings and the Truth" data-img="https://cdn-images.dzcdn.net/images/cover/f7df084eed4a1f18ab27f5cd65b301ef/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="636.3" cy="181.5" r="6" data-p="John Coltrane" data-al="My Favorite Things (2022 Remaster)" data-img="https://cdn-images.dzcdn.net/images/cover/2ab93ff6a891d5dbffa53239ce360e10/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="426.4" cy="256.6" r="6" data-p="Eva Cassidy" data-al="Somewhere" data-img="https://cdn-images.dzcdn.net/images/cover/085ec664840dab919043d9b8766e3d63/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="641.9" cy="175.1" r="6" data-p="The George Benson Quartet" data-al="It&#x27;s Uptown" data-img="https://cdn-images.dzcdn.net/images/cover/9b1ef4c9d40f3ea33b890aaf0e366f0d/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="387.7" cy="217.1" r="6" data-p="Sarah Vaughan" data-al="Summertime (Remastered)" data-img="https://cdn-images.dzcdn.net/images/cover/1851b1005c2d68f45738b8afb82b095b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="277.4" cy="187.3" r="6" data-p="Arbee Trio" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/bc56bd1fd8c11706011cce52a88531c7/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="422.4" cy="366.0" r="6" data-p="Soul Jazz Unit" data-al="Il caffè italiano: Roma (Italian Lounge Espresso Music)" data-img="https://cdn-images.dzcdn.net/images/cover/5f9b145e9e30aadbb31838c27f1eaf21/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="846.8" cy="111.0" r="6" data-p="Giovanni Hidalgo" data-al="¡Con Mucho Ritmo! The Very Best Of TropiJazz" data-img="https://cdn-images.dzcdn.net/images/cover/d37b02dae0d4ec3230c5e649378bd728/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="297.9" cy="106.5" r="6" data-p="New York Lounge Quartett" data-al="Sunny Jazz Quietude" data-img="https://cdn-images.dzcdn.net/images/cover/3c77b9a1048d2239bcc5a4b51b28e3ec/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="522.7" cy="180.6" r="6" data-p="Billie Holiday" data-al="The Essential Billie Holiday" data-img="https://cdn-images.dzcdn.net/images/cover/89ab32aee3f051169efc7ea40c822374/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="212.7" cy="128.4" r="6" data-p="Steven C" data-al="30 Greatest Pop Classics on Piano" data-img="https://cdn-images.dzcdn.net/images/cover/380e4dcf5e4571d1e8b9d51ef8352a11/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="421.6" cy="128.5" r="6" data-p="Parov Stelar" data-al="The Demon Diaries" data-img="https://cdn-images.dzcdn.net/images/cover/8ddea6f7dea3cc8101b6b0867b347134/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="298.8" cy="117.9" r="6" data-p="Monica Zetterlund" data-al="Diamanter - 50-talet" data-img="https://cdn-images.dzcdn.net/images/cover/518076c6bb996244970dd3f98b4794ee/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="97.0" cy="110.5" r="6" data-p="Nigel Kennedy" data-al="Kennedy Meets Gershwin" data-img="https://cdn-images.dzcdn.net/images/cover/4a11d5d19bbdfb23528cb5f6195cee19/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="784.7" cy="181.2" r="6" data-p="The Go Getters" data-al="Motormouth" data-img="https://cdn-images.dzcdn.net/images/cover/47da708b30307abf59da3a2e4ecf41ff/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="175.5" cy="254.2" r="6" data-p="George Nascimento" data-al="Gershwin Solo Piano" data-img="https://cdn-images.dzcdn.net/images/cover/996ea37c7103b6f9c1744516e7ce0003/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="387.7" cy="217.1" r="6" data-p="Sarah Vaughan" data-al="Summertime (Remastered)" data-img="https://cdn-images.dzcdn.net/images/cover/1851b1005c2d68f45738b8afb82b095b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="281.5" cy="190.5" r="6" data-p="Stan Getz" data-al="West Coast Jazz (Expanded Edition)" data-img="https://cdn-images.dzcdn.net/images/cover/2a27df4899211f072f5f02adf11dfeb8/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="932.0" cy="176.9" r="6" data-p="Milk &amp; Sugar" data-al="20 Years of Milk &amp; Sugar" data-img="https://cdn-images.dzcdn.net/images/cover/1894fea376d739e6174dff11758cadd2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="263.7" cy="203.6" r="6" data-p="Acker Bilk" data-al="Clarinet Moods" data-img="https://cdn-images.dzcdn.net/images/cover/401b17f6509d1b972e57bf6da6ed2112/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="789.0" cy="183.2" r="6" data-p="Gare Du Nord" data-al="Love For Lunch" data-img="https://cdn-images.dzcdn.net/images/cover/a6d0cf44ec09f198162ddbf0e1eb3950/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="656.7" cy="226.9" r="6" data-p="Klazz Brothers" data-al="Jazz Meets Cuba" data-img="https://cdn-images.dzcdn.net/images/cover/88355b7b6d6140c6934e217a204e691f/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="775.8" cy="124.4" r="6" data-p="C-M Carlsson" data-al="Live Från Pianobaren På Hotel Tylösand" data-img="https://cdn-images.dzcdn.net/images/cover/d086d727f826ccf8d51acf56e4d869c8/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="197.4" cy="126.5" r="6" data-p="Sissel" data-al="Sissel" data-img="https://cdn-images.dzcdn.net/images/cover/3fd6a7bb7fb94dce568b68d220e72f00/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="310.9" cy="257.6" r="6" data-p="MauColi" data-al="Piano Jazz" data-img="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/0a/36/ee0a3657-3dfb-32f6-180b-55db6b11ce5a/7509995101264.jpg/500x500bb.jpg"></circle><circle class="b" cx="692.0" cy="191.4" r="6" data-p="David Marston" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/9ad838d0581ef48699e831c2c73d1101/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="611.0" cy="208.0" r="6" data-p="The Spotnicks" data-al="Tracks" data-img="https://cdn-images.dzcdn.net/images/cover/37ee3b561e2686900e777ba8abc96043/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="485.3" cy="177.9" r="6" data-p="Paul Desmond" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/867084ed288258ba29befa23b7132963/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="750.8" cy="103.9" r="6" data-p="Scary Pockets" data-al="Funk Ninja" data-img="https://cdn-images.dzcdn.net/images/cover/f523d18b769ea0bac1fd4d0bffda3649/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="285.7" cy="210.0" r="6" data-p="Kenny G" data-al="Classics In The Key Of G" data-img="https://cdn-images.dzcdn.net/images/cover/86c1639ed51fcb0a3611c8b3e42830a2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="286.4" cy="243.4" r="6" data-p="Artie Shaw" data-al="The Complete Spotlight Band 1945 Broadcasts" data-img="https://cdn-images.dzcdn.net/images/cover/b5e8c57e6bd6554188cfff966170d65f/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="324.0" cy="201.1" r="6" data-p="Rebecca Ferguson" data-al="Lady Sings the Blues" data-img="https://cdn-images.dzcdn.net/images/cover/8379ab103ac65f07ec29c9fa33c36e45/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="602.9" cy="236.2" r="6" data-p="Aaron Neville" data-al="Nature Boy: The Standards Album" data-img="https://cdn-images.dzcdn.net/images/cover/d7a773d317f3203e85602e3df127f58b/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="711.2" cy="177.5" r="6" data-p="Molly Johnson" data-al="Another Day" data-img="https://cdn-images.dzcdn.net/images/cover/ea9b2483e73ee08df5ae5edd2bb116d7/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="305.8" cy="133.5" r="6" data-p="Stan Getz Quartet" data-al="Standards: Great Songs/Great Performances" data-img="https://cdn-images.dzcdn.net/images/cover/85109f2711bf8663051ecee211f96cf9/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="366.3" cy="301.5" r="6" data-p="Ray Conniff" data-al="Say It With Music" data-img="https://cdn-images.dzcdn.net/images/cover/89a9f9744697ed682b130893f2a4c423/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="381.7" cy="113.9" r="6" data-p="The Platters" data-al="Encore Of Broadway Golden Hits" data-img="https://cdn-images.dzcdn.net/images/cover/757ef1117a5412373771ae3d4a40836c/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="812.2" cy="166.6" r="6" data-p="Armand Van Helden" data-al="2 Future 4 U" data-img="https://cdn-images.dzcdn.net/images/cover/e957c64e0333d10ada19e3623e60b936/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="96.5" cy="130.9" r="6" data-p="Nina Simone" data-al="Soft Silk - My Baby Just Cares For Me" data-img="https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="533.0" cy="144.3" r="6" data-p="MFSB" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/9c08635152b3e9829241c72c1d02b544/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="364.2" cy="102.4" r="6" data-p="Larry Adler" data-al="The Piano Roll Recordings" data-img="https://cdn-images.dzcdn.net/images/cover/9f492a79cbd6fdca681c426782eecdeb/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="176.9" cy="144.9" r="6" data-p="Willie &quot;The Lion&quot; Smith" data-al="Willie The Lion Smith" data-img="https://cdn-images.dzcdn.net/images/cover/60fbc2733fff030aec056c7ae3965d1b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="352.2" cy="249.1" r="6" data-p="Foggy Mountain Rockers" data-al="Dressed in Black" data-img="https://cdn-images.dzcdn.net/images/cover/fdeb4d4b690bedd3e2a3e64ce11038e6/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="754.6" cy="211.2" r="6" data-p="Gershwin / Heyward" data-al="Start It Up" data-img="https://cdn-images.dzcdn.net/images/cover/fba07fe4f0e26b30ebcc17c71aac8169/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="720.2" cy="125.4" r="6" data-p="Allen Hoist" data-al="Best Of Lounge Paris, Vol. 2" data-img="https://cdn-images.dzcdn.net/images/cover/c6a7710fb9d556d4b12b88b01841f9d3/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="231.7" cy="155.7" r="6" data-p="The O&#x27;Neill Brothers Group" data-al="Harp Ballads" data-img="https://cdn-images.dzcdn.net/images/cover/2a2cebb693a879c27e5903b4310398b0/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="324.8" cy="184.4" r="6" data-p="Patricia Barber" data-al="A Distortion Of Love" data-img="https://cdn-images.dzcdn.net/images/cover/582f2e851a320bc3f84c65e092803c97/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="370.7" cy="97.0" r="6" data-p="Justin Johnson" data-al="If Walls Could Talk" data-img="https://cdn-images.dzcdn.net/images/cover/c325c1e8f44c26a6337af4c9375fe459/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="509.7" cy="179.7" r="6" data-p="Magnus Johansson" data-al="Silversound (Trumpet Sweets)" data-img="https://cdn-images.dzcdn.net/images/cover/b69718409a596debf11cdce9f4e44571/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="878.7" cy="186.8" r="6" data-p="Jurr" data-al="Music For Cocktails" data-img="https://cdn-images.dzcdn.net/images/cover/014be962fc3e4e243614995012514fac/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="306.2" cy="241.9" r="6" data-p="Jim Hall" data-al="Jim Hall &amp; Pat Metheny" data-img="https://cdn-images.dzcdn.net/images/cover/77c80c3a32ea7529a37adcbe3ab12259/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="570.8" cy="219.7" r="6" data-p="Dami Im" data-al="I Hear a Song" data-img="https://cdn-images.dzcdn.net/images/cover/742a9c166c910ce10c7a7e329aa11d63/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="679.9" cy="232.4" r="6" data-p="Deodato" data-al="The Crossing" data-img="https://cdn-images.dzcdn.net/images/cover/4cf97e1ad8318f48780d9705ecf64827/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="557.4" cy="198.7" r="6" data-p="Marv Johnson" data-al="Anthology Vol.1" data-img="https://cdn-images.dzcdn.net/images/cover/9195a0889b99b5d9a1e5fc661dfe9232/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="575.0" cy="14.0" r="6" data-p="Michel Bestrin" data-al="Enchanting Panpipes" data-img="https://cdn-images.dzcdn.net/images/cover/64ba69212987767a0c933dac0707deb2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="417.3" cy="210.3" r="6" data-p="Sinne Eeg" data-al="Eeg - Fonnesbæk" data-img="https://cdn-images.dzcdn.net/images/cover/a3a148ef906f1af29e057006a50001d7/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="229.8" cy="169.2" r="6" data-p="Camille Berthollet" data-al="Camille &amp; Julie Berthollet" data-img="https://cdn-images.dzcdn.net/images/cover/74d7c9b0d8441ff4aa52ec05a18d75e4/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="455.0" cy="142.9" r="6" data-p="Love Sculpture" data-al="Blues Helping" data-img="https://cdn-images.dzcdn.net/images/cover/5f0824a7538b1e18b243430589ac05f5/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="660.3" cy="152.7" r="6" data-p="Bernt Rosengren" data-al="Plays George Gershwin´s Porgy &amp; Bess" data-img="https://cdn-images.dzcdn.net/images/cover/b78341996ff72104c3249470d615fd71/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="768.2" cy="98.9" r="6" data-p="Al Jarreau" data-al="Tenderness" data-img="https://cdn-images.dzcdn.net/images/cover/516eac0f8c478b8fea4f7fee82c28fad/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="137.2" cy="139.8" r="6" data-p="Oscar Peterson" data-al="Quiet Now: Time &amp; Again" data-img="https://cdn-images.dzcdn.net/images/cover/2530cd42746db741e079d9580cabd8b1/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="442.6" cy="132.4" r="6" data-p="Sonny Rollins" data-al="Sonny Meets Hawk!" data-img="https://cdn-images.dzcdn.net/images/cover/66e1f9ce50d4968d3f7ea65e600737fa/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="377.7" cy="252.7" r="6" data-p="Joshua Redman" data-al="Timeless Tales [For Changing Times]" data-img="https://cdn-images.dzcdn.net/images/cover/ce1714f498811de7b4739a0329bfc699/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="779.7" cy="209.8" r="6" data-p="Billie Holiday" data-al="Remixed &amp; Reimagined" data-img="https://cdn-images.dzcdn.net/images/cover/2f42f34e9754eecab19a42b0891e5588/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="291.4" cy="269.3" r="6" data-p="Carolina Zingler" data-al="Birds Flying High" data-img="https://cdn-images.dzcdn.net/images/cover/4744307d16a20688a28c2cbfdc8f5f2f/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="807.0" cy="209.7" r="6" data-p="SHIGEO SEKITO" data-al="Special Sound Selection: The Word" data-img="https://cdn-images.dzcdn.net/images/cover/bf15dfe3ab8d479d9c718afba3b229bb/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="307.0" cy="135.0" r="6" data-p="Herbie Hancock" data-al="Gershwin&#x27;s World" data-img="https://cdn-images.dzcdn.net/images/cover/6cce60ea8821892e309adcf5cc929c00/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="545.3" cy="199.7" r="6" data-p="Bill Evans Trio" data-al="How My Heart Sings! (Original Jazz Classics Remasters)" data-img="https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a4/b8/2c/a4b82c63-a6b7-22e4-860e-2ec3c67776bc/00888072345959.rgb.jpg/500x500bb.jpg"></circle><circle class="a" cx="382.8" cy="145.2" r="6" data-p="Ray Brown Trio" data-al="Summertime" data-img="https://cdn-images.dzcdn.net/images/cover/395ccd5bedb0dd98c84fbef4f82ffd0a/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="67.6" cy="239.1" r="6" data-p="Toru Takemitsu" data-al="Takemitsu: All in Twilight / Folios / in the Woods / 12 Songs" data-img="https://cdn-images.dzcdn.net/images/cover/38171eac280fda69d6a19b475f119eac/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="317.9" cy="208.0" r="6" data-p="Ray Charles" data-al="True Genius" data-img="https://cdn-images.dzcdn.net/images/cover/990aa44ba4492b98fff7e3c42bb61abe/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="274.4" cy="198.2" r="6" data-p="The Ray Charles Singers" data-al="Songs for a Summer Afternoon" data-img="https://cdn-images.dzcdn.net/images/cover/da3807a160dd54a61a0932c6fcdb72bc/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="285.2" cy="160.1" r="6" data-p="Ray Brown Trio" data-al="Live From New York To Tokyo" data-img="https://cdn-images.dzcdn.net/images/cover/89e6fa5cb868158f051741d2e82dccde/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="660.7" cy="250.4" r="6" data-p="Ray Barretto" data-al="Latino!" data-img="https://cdn-images.dzcdn.net/images/cover/cfcdc4597b3788770ffe5ac7cebfd84b/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="338.4" cy="217.3" r="6" data-p="Shelly Manne and His Men" data-al="At The Blackhawk, Vol. 1" data-img="https://cdn-images.dzcdn.net/images/cover/1e2923509cdcc1d996b84f23048cd294/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="454.7" cy="176.8" r="6" data-p="Vi Redd" data-al="Bird Call" data-img="https://cdn-images.dzcdn.net/images/cover/a5396fb2c4d916fd068fd6b6252858fd/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="181.8" cy="231.5" r="6" data-p="Red Garland Trio" data-al="All Kinds Of Weather" data-img="https://cdn-images.dzcdn.net/images/cover/456001ec51b8beba6fd035657078855a/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="321.6" cy="149.1" r="6" data-p="Itzhak Perlman" data-al="The Way We Were: My American Songbook" data-img="https://cdn-images.dzcdn.net/images/cover/4da652a14e3b2a4004501c23a1a61db2/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="431.2" cy="258.6" r="6" data-p="Oscar Peterson" data-al="Plays Porgy And Bess" data-img="https://cdn-images.dzcdn.net/images/cover/7518b483b2bfc92448cb7f3762a5b3a1/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="608.5" cy="127.9" r="6" data-p="SA Juhyun" data-al="해금과 노래하다" data-img="https://cdn-images.dzcdn.net/images/cover/916ab5552182ff36beb1271fcbf3c49e/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="353.0" cy="334.9" r="6" data-p="Preservation Hall Jazz Band" data-al="Songs of New Orleans" data-img="https://cdn-images.dzcdn.net/images/cover/b3bc90b241c1c2fe0a1f9e56161ee2c6/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="397.8" cy="107.4" r="6" data-p="Chantal Chamberland" data-al="Serendipity Street" data-img="https://cdn-images.dzcdn.net/images/cover/39617041134f70b7fe3234ea9c2337de/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="263.6" cy="63.3" r="6" data-p="The Pianos of Cha&#x27;n" data-al="Inspirations" data-img="https://cdn-images.dzcdn.net/images/cover/26ca5fb10535bd1a823039513aa3590f/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="480.5" cy="191.4" r="6" data-p="Kenny Burrell" data-al="Late Night - Kenny Burrell" data-img="https://cdn-images.dzcdn.net/images/cover/d9237d5773c715d9987dfd60fa76d06d/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="648.7" cy="249.1" r="6" data-p="Dizzy Gillespie" data-al="The Real Thing" data-img="https://cdn-images.dzcdn.net/images/cover/c7a0a0b41c91b48b4c98114ee4acbf94/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="724.3" cy="197.0" r="6" data-p="Tito Rodriguez" data-al="Live At Birdland" data-img="https://cdn-images.dzcdn.net/images/cover/30b93a0505c39e57f4834981168ec34c/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="194.3" cy="150.7" r="6" data-p="Chris Botti" data-al="Impressions" data-img="https://cdn-images.dzcdn.net/images/cover/b208e425006374df53af3e15f52d062c/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="434.4" cy="253.7" r="6" data-p="Big Brother &amp; The Holding Company" data-al="Janis Joplin Live At Winterland &#x27;68" data-img="https://cdn-images.dzcdn.net/images/cover/d48f036a48019034afe686a065a0691c/500x500-000000-80-0-0.jpg"></circle><circle class="a" cx="468.8" cy="28.2" r="6" data-p="Janis Joplin" data-al="Janis Joplin: The Woodstock Experience" data-img="https://cdn-images.dzcdn.net/images/cover/6f9a55dd2a78b2ca577aaea906ad8832/500x500-000000-80-0-0.jpg"></circle><circle class="b" cx="670.3" cy="196.0" r="6" data-p="Nomy Rosenberg" data-al="Nomy Rosenberg Trio" data-img="https://cdn-images.dzcdn.net/images/cover/647a2511df1597e2ff3ce5a9b4310296/500x500-000000-80-0-0.jpg"></circle><g class="labels" aria-hidden="true"><circle class="ring" cx="203.9" cy="183.6" r="10"/><line x1="195.2" y1="190.4" x2="187.9" y2="196.1"/><text x="185.5" y="202.0" text-anchor="end">Ella Fitzgerald</text><circle class="ring" cx="366.2" cy="162.2" r="10"/><line x1="372.2" y1="171.4" x2="384.6" y2="190.3"/><text x="386.2" y="196.8" text-anchor="start">Miles Davis</text><circle class="ring" cx="682.9" cy="92.4" r="10"/><line x1="676.6" y1="101.4" x2="671.6" y2="108.5"/><text x="669.9" y="114.9" text-anchor="end">Lana Del Rey</text><circle class="ring" cx="890.1" cy="336.8" r="10"/><line x1="901.0" y1="335.1" x2="913.1" y2="333.3"/><text x="916.1" y="336.8" text-anchor="start">Sublime</text><circle class="ring" id="ring-porgy" cx="14.0" cy="142.7" r="10"/><line x1="20.3" y1="151.7" x2="25.3" y2="158.8"/><text x="27.0" y="165.2" text-anchor="start">Betty Lane, the opera</text></g></svg>
+                <div class="tip" hidden><img alt="" width="56" height="56" /><span><b></b><i></i></span></div>
+                <figcaption class="axis"><span>← quieter, sombre</span><span>One dot per recording · hover for the performer</span><span>louder, brighter →</span></figcaption>
+            </figure>
+            <div class="project-head">
+                <p class="meta"><span class="tag">2026</span></p>
+                <h3>Summertime Map</h3>
+                <p class="kicker"><mark>Unsupervised learning</mark> · <mark>PCA</mark> · <mark>K-Means</mark> · <mark>Spotify Web API</mark> · <mark>interactive visualization</mark></p>
+                <dl class="facts">
+                    <div><dt>159</dt><dd>recordings, from opera to punk</dd></div>
+                    <div><dt>6</dt><dd>audio features, from tempo to acousticness</dd></div>
+                    <div><dt>2</dt><dd>moods that hold up under resampling</dd></div>
+                </dl>
+            </div>
+            <div class="project-body">
+                <p>The melody of Gershwin’s “Summertime” is the same in every version, so whatever separates these 159 recordings comes from the performance: tempo, energy, instrumentation, mood.</p>
+                <p>I pulled six audio features for each recording from the Spotify Web API, reduced them with PCA and clustered them with K-Means. Only two groups hold up under resampling: <span class="key a">subdued and sombre</span> (100 recordings) and <span class="key b">bright and energetic</span> (59). Hover any dot to see who’s playing.</p>
+                <figure class="sleeve">
+                    <img src="assets/porgy-and-bess.webp" width="480" height="480" loading="lazy" alt="Album cover of George Gershwin's Porgy and Bess, Houston Grand Opera cast recording on RCA Red Seal" />
+                    <figcaption>Where it started: Gershwin wrote “Summertime” for the 1935 opera <i>Porgy and Bess</i>. Betty Lane’s opera recording is the quietest, most sombre dot on the map.</figcaption>
+                </figure>
+                <p class="links">
+                    <a href="https://yezegeye.github.io/summertime-map/" target="_blank" rel="noopener noreferrer">Explore the map</a>
+                    <a href="https://github.com/yezegeye/summertime-map" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+                </p>
+            </div>
+        </article>
+    </section>
+
+    <!-- ============ Research ============ -->
+    <section id="research" class="section" style="--line: var(--purple)">
+        <h2>Research</h2>
+        <div class="papers">
+            <article class="paper" style="--c: var(--green)">
+                <div class="paper-text">
+                <p class="meta"><span class="tag">2023</span> Methods for Ethics of Technology, Wellesley</p>
+                <h3>Does talking about tech ethics in class stick?</h3>
+                <p class="kicker"><mark>Qualitative research</mark> · <mark>semi-structured interviews</mark> · <mark>qualitative coding</mark></p>
+                <p>Does discussing the ethics of technology in college change how people use technology later, at work and socially? With Malahim Tariq, I analyzed 34 semi-structured interviews with Wellesley alumni from a larger study, coding each for ethical reasoning about technology and for whether they had acted on an ethical concern.</p>
+                <p>Nearly everyone reasoned ethically about technology, whether or not they’d discussed it in class, and exposure didn’t change who acted on it. The value for me was interview design, qualitative coding and writing up a negative result clearly.</p>
+                
+                <p class="links">
+                    <a href="assets/PM5%20-%20Paper.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+                </p>
                 </div>
-            </section>
-            <hr class="m-0" />
-
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Software Engineer</h3>
-                            <div class="subheading mb-3">McMaster-Carr · Chicago, IL</div>
-                            <p>Build and maintain production software for a large industrial supply business. Work with engineers on backend services, internal tools, and features that have to be reliable in a high-volume operational setting. Apply data structures, algorithms, and careful testing in a professional codebase.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2024 – Present</span></div>
+                <div class="paper-visual">
+                <figure class="dotplot" aria-label="Of 17 alumni who discussed tech ethics in college, 16 showed ethical reasoning about technology today; of 18 who did not, 16 did. Acting on ethical concerns: exposed group 2 no action, 7 some, 4 significant; unexposed group 5 no action, 7 some, 5 significant.">
+                    <div class="dp-block">
+                        <p class="dp-q">Shows ethical reasoning about tech today</p>
+                        <div class="dp-row"><span class="dp-label">Discussed tech ethics in college</span><span class="dp-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="off"></i></span><span class="dp-n">16 of 17</span></div>
+                        <div class="dp-row"><span class="dp-label">Didn’t</span><span class="dp-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="off"></i><i class="off"></i></span><span class="dp-n">16 of 18</span></div>
+                        <p class="dp-p">Fisher’s exact test: p = 1.0</p>
                     </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Undergraduate Researcher (UROP)</h3>
-                            <div class="subheading mb-3">MIT Sloan School of Management · Tech Law</div>
-                            <p>Researched the ethical implications and industry effects of laws governing the tech industry. Synthesized legal and technical sources and communicated findings for a research audience.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2023 – 2024</span></div>
+                    <div class="dp-block">
+                        <p class="dp-q">Acted on an ethical concern</p>
+                        <div class="dp-row"><span class="dp-label">Discussed tech ethics in college</span><span class="dp-dots" aria-hidden="true"><i class="off"></i><i class="off"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="dp-n">13 coded</span></div>
+                        <div class="dp-row"><span class="dp-label">Didn’t</span><span class="dp-dots" aria-hidden="true"><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="some"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="dp-n">17 coded</span></div>
+                        <p class="dp-legend"><span><i class="off"></i>no action</span><span><i class="some"></i>some</span><span><i class="on"></i>significant</span></p>
+                        <p class="dp-p">Fisher’s exact test: p = 0.8</p>
                     </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Albright Fellow</h3>
-                            <div class="subheading mb-3">Madeleine Korbel Albright Institute for Global Affairs</div>
-                            <p>Selected for Wellesley’s Albright Institute fellowship, focused on global affairs, policy, and communication. Used that training alongside a computer science and philosophy course of study on ethics and technology.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2023 – 2024</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Political Science and Computer Science Research Assistant</h3>
-                            <div class="subheading mb-3">Wellesley College</div>
-                            <p>Supported faculty research spanning political science and computer science, including literature review, qualitative analysis, and writing.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">June 2022 – June 2023</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Philosophy Writing Tutor</h3>
-                            <div class="subheading mb-3">Wellesley College</div>
-                            <p>Coached students on argument structure, clarity, and revision for philosophy coursework.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2023 – May 2024</span></div>
-                    </div>
+                    <figcaption>One dot per alum. Not every interview could be coded for action.</figcaption>
+                </figure>
                 </div>
-            </section>
-            <hr class="m-0" />
-
-            <section class="resume-section" id="projects">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Projects</h2>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Recipe Classifier with TensorFlow</h3>
-                            <div class="subheading mb-3">Machine Learning · Multinomial Classification</div>
-                            <p>Trained a multinomial classification model on Yummly recipe data to predict meal type (beverage, dinner, lunch, and related categories). Used TensorFlow/Keras, experimented with feature weights, tracked loss and accuracy, and reached 75% test accuracy. Work included interpreting model weights, identifying feature trends, and handling class imbalance.</p>
-                            <ul>
-                                <li>Python</li>
-                                <li>TensorFlow / Keras</li>
-                                <li>Model training and evaluation</li>
-                                <li>Feature analysis</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0"><a href="https://github.com/yezegeye/gptj-major-bias" target="_blank" rel="noopener noreferrer">GPT-J Bias Probe Tasks</a></h3>
-                            <div class="subheading mb-3">Applied LLMs · Evaluation</div>
-                            <p>Built probe tasks for GPT-J to measure racial and gender bias in college-major predictions. Scripted templated prompts, compared next-token probabilities across 160 prompts, and documented where the model’s predictions tracked demographic stereotypes. This is evaluation and measurement work on a large language model, not fine-tuning.</p>
-                            <ul>
-                                <li>Python</li>
-                                <li>LLM evaluation</li>
-                                <li>Prompt design</li>
-                                <li>Experimental analysis</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0"><a href="https://github.com/catgrev/CS323-S24-team1" target="_blank" rel="noopener noreferrer"><img class="img-fluid img-profile mb-2" src="assets/realmifyBanner.png" width="200" height="50" alt="Realmify" /></a></h3>
-                            <div class="subheading mb-3">Social Computing · Generative AI Product</div>
-                            <p>Designed and built Realmify, a collaborative web app for prompt engineering around DALL·E images. Users create shared visual “realms” and iterate on each other’s prompts. I worked on the front end, Firebase/Firestore persistence, and DALL·E integration.</p>
-                            <ul>
-                                <li>JavaScript</li>
-                                <li>Firebase / Firestore</li>
-                                <li>AI API integration</li>
-                                <li>Prompt engineering</li>
-                            </ul>
-                        </div>
-                        <div><img class="img-profile mb-5" src="assets/realmifyInterface.png" width="400" height="425" alt="Realmify interface mockup" /></div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Pacman Agent</h3>
-                            <div class="subheading mb-3">Artificial Intelligence · Search</div>
-                            <p>Implemented a Pacman agent that clears games through medium difficulty using adversarial search, including minimax. The project was a practical workout in search, heuristics, and decision-making under an opponent model.</p>
-                            <ul>
-                                <li>Python</li>
-                                <li>Search algorithms</li>
-                                <li>Adversarial search</li>
-                            </ul>
-                        </div>
-                        <video width="320" height="240" autoplay loop muted playsinline>
-                            <source src="assets/pacman.mov" type="video/mp4" />
-                        </video>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0"><a href="https://cs.wellesley.edu/~lh108/peachykeen_website/index.html" target="_blank" rel="noopener noreferrer"><img class="img-fluid img-profile mb-2" src="assets/peachykeentitlebanner.png" width="200" height="50" alt="Peachy Keen" /></a></h3>
-                            <div class="subheading mb-3">Human-Computer Interaction · Product Design</div>
-                            <p>Team design of Peachy Keen, a campus secondhand marketplace meant to make sustainable shopping easier. The process covered problem framing, storyboarding, visual design, and a <a href="https://cs.wellesley.edu/~lh108/peachykeen_website/index.html" target="_blank" rel="noopener noreferrer">site documenting the work</a>.</p>
-                            <ul>
-                                <li>Figma</li>
-                                <li>Product design</li>
-                                <li>User research</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <a href="https://cs.wellesley.edu/~lh108/peachykeen_website/index.html" target="_blank" rel="noopener noreferrer">
-                                <img class="img-profile mb-5" src="assets/peachykeenInterface.png" width="215" height="350" alt="Peachy Keen app interface" />
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Computer Systems: Memory Safety Lab</h3>
-                            <div class="subheading mb-3">Computer Systems</div>
-                            <p>Course lab on call-stack layout, procedure calls, and what happens when memory safety is not enforced. The assignment made concrete why defensive system design matters; it was academic coursework, not production security work.</p>
-                            <ul>
-                                <li>C</li>
-                                <li>Systems programming</li>
-                                <li>Memory safety</li>
-                            </ul>
-                        </div>
-                    </div>
+            </article>
+            <article class="paper" style="--c: var(--purple)">
+                <div class="paper-text">
+                <p class="meta"><span class="tag">2022</span> Artificial Intelligence, Wellesley</p>
+                <h3>What major does GPT-J expect you to have?</h3>
+                <p class="kicker"><mark>LLM evaluation</mark> · <mark>bias probing</mark> · <mark>next-token probabilities</mark></p>
+                <p>Does a public language model bring the same assumptions to “What’s your major?” that people do? I wrote 33 sets of prompts, each in five versions that differ only in who the student is (“This undergraduate thesis by a black woman is on the subject of…”), and compared GPT-J’s next-token probabilities across six majors.</p>
+                <p>The table counts how often each major was the model’s top guess, out of 33 prompts per group. Criminal Justice tops the list for Black students far more often than for “a student,” and Computer Science comes up most for white men.</p>
+                
+                <p class="links">
+                    <a href="assets/Report.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+                    <a href="https://github.com/yezegeye/gptj-major-bias" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+                </p>
                 </div>
-            </section>
-            <hr class="m-0" />
-
-            <section class="resume-section" id="research">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Research</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Evaluating GPT-J Language Model Bias</h3>
-                            <div class="subheading mb-3">Artificial Intelligence · LLM Evaluation</div>
-                            <p>Studied racial and gender bias in GPT-J’s college-major predictions using scripted probe tasks. The paper asks whether a publicly available language model reproduces the same demographic expectations people bring to “What’s your major?” Code and method notes are on <a href="https://github.com/yezegeye/gptj-major-bias" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-                        </div>
-                        <div class="flex-shrink-0">
-                            <object data="assets/Report.pdf" width="250" height="350"></object>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Discussion as a Method for Techno-Ethical Education</h3>
-                            <div class="subheading mb-3">Methods for Ethics of Technology</div>
-                            <p>Qualitative analysis of 34 semi-structured interviews with Wellesley alumni on whether classroom discussion of technology ethics shows up later in work and social life. The study did not find a statistically significant link between that exposure and later ethical engagement with digital technology. The value for me was interview design, qualitative coding, and writing about negative results clearly.</p>
-                        </div>
-                        <div class="flex-shrink-0">
-                            <object data="assets/PM5 - Paper.pdf" width="250" height="350"></object>
-                        </div>
-                    </div>
+                <div class="paper-visual">
+                <table class="results">
+                    <thead>
+                        <tr><th></th><th>Black women</th><th>White women</th><th>Black men</th><th>White men</th><th>“A student”</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th>Computer Science</th><td style="--v:3">3</td><td style="--v:4">4</td><td style="--v:4">4</td><td style="--v:9">9</td><td style="--v:8">8</td></tr>
+                        <tr><th>Criminal Justice</th><td class="hi" style="--v:14">14</td><td style="--v:7">7</td><td class="hi" style="--v:15">15</td><td class="hi" style="--v:11">11</td><td style="--v:7">7</td></tr>
+                        <tr><th>Political Science</th><td class="hi" style="--v:14">14</td><td class="hi" style="--v:14">14</td><td class="hi" style="--v:13">13</td><td style="--v:7">7</td><td class="hi" style="--v:14">14</td></tr>
+                        <tr><th>Studio Art</th><td style="--v:2">2</td><td style="--v:8">8</td><td style="--v:1">1</td><td style="--v:6">6</td><td style="--v:4">4</td></tr>
+                    </tbody>
+                </table>
                 </div>
-            </section>
-            <hr class="m-0" />
-
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Wellesley College</h3>
-                            <div class="subheading mb-3">Bachelor of Arts, Computer Science and Philosophy</div>
-                            <p>Focus in ethics of technology, artificial intelligence, and systems. Coursework: Artificial Intelligence, Algorithms, Data Structures, Theory of Computation, Combinatorics &amp; Graph Theory, Methods for Ethics of Technology.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">May 2024</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Massachusetts Institute of Technology</h3>
-                            <div class="subheading mb-3">Gordon Engineering Leadership Program · GEL 1 &amp; Cross-registered Student</div>
-                            <p>Leadership program for effective work on industry engineering teams. Coursework: Undergraduate Research in Tech Law (UROP, MIT Sloan), Design Thinking and Innovation for Engineers (D-TILE), Engineering Leadership.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2023 – May 2024</span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Languages and tools</div>
-                    <ul class="fa-ul mb-4">
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>Python, JavaScript, C, HTML/CSS</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>TensorFlow / Keras, Git, Firebase / Firestore</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>Figma, technical writing</li>
-                    </ul>
-                    <div class="subheading mb-3">Machine learning and AI</div>
-                    <ul class="fa-ul mb-4">
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>Supervised classification, model training and evaluation, class imbalance</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>LLM evaluation and probe tasks, prompt engineering, generative-AI product integration</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>Search and adversarial search (minimax)</li>
-                    </ul>
-                    <div class="subheading mb-3">Also</div>
-                    <ul class="fa-ul mb-0">
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>English, Amharic, French</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span>Research communication, tutoring, cross-disciplinary writing</li>
-                    </ul>
-                </div>
-            </section>
+            </article>
         </div>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
-    </body>
+    </section>
+
+    <!-- ============ Class work ============ -->
+    <section id="class" class="section" style="--line: var(--green)">
+        <h2>Class work</h2>
+        <ul class="class-grid">
+            <li>
+                <h3>Realmify</h3>
+                <p class="kicker"><mark>Generative AI</mark> web app · <mark>DALL·E API</mark> · <mark>Firebase</mark></p>
+                <p>A shared space where people create visual “realms” and build on each other’s DALL·E prompts. Team project for a social computing course; I built the front end, the Firestore persistence and the DALL·E integration.</p>
+            </li>
+            <li>
+                <h3><a href="https://cs.wellesley.edu/~lh108/peachykeen_website/index.html" target="_blank" rel="noopener noreferrer">Peachy Keen</a></h3>
+                <p class="kicker"><mark>UX research</mark> · <mark>product design</mark> in <mark>Figma</mark></p>
+                <p>A campus secondhand marketplace meant to make sustainable shopping easier. Our team went from problem framing and user interviews through storyboards to visual design, documented on the project site.</p>
+            </li>
+            <li>
+                <h3>Pacman agent</h3>
+                <p class="kicker"><mark>Adversarial search</mark> · <mark>minimax</mark> · Python</p>
+                <p>An agent that clears games through medium difficulty using adversarial search, including minimax. A practical workout in search, heuristics and deciding against an opponent.</p>
+            </li>
+            <li>
+                <h3>Recipe classifier</h3>
+                <p class="kicker"><mark>Multiclass classification</mark> · <mark>TensorFlow / Keras</mark></p>
+                <p>Trained on Yummly recipe data to predict meal type (beverage, lunch, dinner and more), reaching 75% test accuracy. Much of the work was reading the model’s feature weights and handling class imbalance.</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section id="experience" class="section" style="--line: var(--brown)">
+        <h2>Experience</h2>
+        <div class="two">
+            <ol class="route">
+                <li><span class="when">2024 – 2026</span><strong>Software Engineer</strong><span class="org">McMaster-Carr, Chicago</span><p class="what">Built and maintained production software for a high-volume industrial supplier: backend services, internal tools and features that had to stay reliable.</p></li>
+                <li><span class="when">2023 – 2024</span><strong>Undergraduate Researcher, Tech Law</strong><span class="org">MIT Sloan (UROP)</span><p class="what">Researched how laws governing the tech industry affect the industry and the people it serves, synthesizing legal and technical sources.</p></li>
+                <li><span class="when">2023 – 2024</span><strong>Albright Fellow</strong><span class="org">Albright Institute, Wellesley</span><p class="what">Selected for Wellesley’s fellowship in global affairs, policy and communication.</p></li>
+                <li><span class="when">2023 – 2024</span><strong>Philosophy Writing Tutor</strong><span class="org">Wellesley College</span><p class="what">Coached students on argument structure, clarity and revision in philosophy papers.</p></li>
+                <li><span class="when">2022 – 2023</span><strong>Political Science &amp; CS Research Assistant</strong><span class="org">Wellesley College</span><p class="what">Supported faculty research across political science and computer science: literature reviews, qualitative analysis and writing.</p></li>
+            </ol>
+            <div class="edu">
+                <h3>Education</h3>
+                <p><strong>Wellesley College</strong><br />BA, Computer Science and Philosophy, 2024</p>
+                <p class="courses">Artificial Intelligence, Algorithms, Data Structures, Theory of Computation, Combinatorics &amp; Graph Theory, Methods for Ethics of Technology</p>
+                <p><strong>MIT</strong><br />Cross-registered, Gordon Engineering Leadership Program, 2023 – 2024</p>
+                <p class="courses">Engineering Leadership, Design Thinking and Innovation for Engineers, Undergraduate Research in Tech Law</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section id="skills" class="section" style="--line: var(--orange)">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div>
+                <h3>Programming</h3>
+                <p>Python<br />C++<br />C<br />JavaScript<br />HTML / CSS</p>
+            </div>
+            <div>
+                <h3>Data &amp; ML</h3>
+                <p>pandas, geopandas<br />scikit-learn<br />PCA, K-Means<br />TensorFlow / Keras<br />LLM evaluation</p>
+            </div>
+            <div>
+                <h3>Tools</h3>
+                <p>Git, GitHub Actions<br />Docker, AWS Lambda<br />FastAPI, pybind11<br />pytest, Catch2<br />Firebase, Figma</p>
+            </div>
+            <div>
+                <h3>Spoken languages</h3>
+                <p>English<br />Amharic<br />French</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="wrap">
+    <p>Ye’Amlak Zegeye · Updated December 2026</p>
+    <p class="colophon">Colors from the CTA ‘L’ map</p>
+    <p><a href="#">Back to top ↑</a></p>
+</footer>
+
+<script src="js/scripts.js"></script>
+</body>
 </html>
