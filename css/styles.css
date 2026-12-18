@@ -238,7 +238,7 @@ strong { color: var(--ink); font-weight: 600; }
 .edu h3, .three h3 { font-size: 1.05rem; margin-bottom: 10px; }
 
 /* ---------- Skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
+.skills { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px; }
 .skills > div { border-top: 1px solid var(--ink); padding-top: 16px; }
 .skills h3 { font-size: 1.05rem; margin-bottom: 10px; }
 .skills p { line-height: 1.75; margin: 0; }

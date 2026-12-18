@@ -1,7 +1,7 @@
 // Local time in Chicago, shown in the header
 const timeEl = document.getElementById('chi-time');
 const fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', minute: '2-digit' });
-const tick = () => { timeEl.textContent = fmt.format(new Date()).toLowerCase(); };
+const tick = () => { timeEl.textContent = ' · ' + fmt.format(new Date()).toLowerCase(); };
 tick();
 setInterval(tick, 15000);
 
